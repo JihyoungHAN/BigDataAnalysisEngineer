@@ -1,0 +1,9 @@
+# Same versions as the official exam environment (12th exam, updated 2026-06-09).
+# Only the packages imported directly; comments kept ASCII so pip can read this file on a cp949 locale.
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+scipy==1.14.1
+statsmodels==0.14.1
+xgboost==2.1.2
+lightgbm==4.5.0
